@@ -1,7 +1,7 @@
 ## Hi, I'm Suleiman
 
-**B.Sc. Applied Computer Science, University of Duisburg-Essen (completed 2026)**  
-**AI Software Development (part-time), SCALA stage systems**
+**AI Engineering & Process Automation** · LLM applications and agentic workflows, measured on held-out data  
+B.Sc. Applied Computer Science, University of Duisburg-Essen (2026) · AI Software Development (part-time), SCALA stage systems
 
 Focus: LLM Engineering · Agentic AI · Retrieval-Augmented Generation · Computer Vision
 
@@ -16,8 +16,8 @@ Currently going deep on **agentic AI with LangGraph** and multi-step reasoning p
 **Production-grade backoffice automation combining Low-Code orchestration with Pro-Code agentic AI.**
 Real-world demo: Gmail → IMAP trigger → LangGraph pipeline (classify → extract → risk-evaluate) → Slack routing.
 `LangGraph` `FastAPI` `Ollama` `n8n` `Docker Compose` `Pydantic v2`
-→ 3-node graph with self-correction loop · 2-stage risk guard · on-premise LLM · containerized end-to-end
-→ Two modes: **local** (no data leaves the host) · **Azure demo**
+→ Linear 3-node graph with deterministic grounding · 2-stage risk guard · measured on a held-out set
+→ Two modes: **local** (no data leaves the host) · **Azure demo** (Container Apps, Managed Identity, deploy via GitHub Actions + OIDC)
 
 ### [Research Engine](https://github.com/SuleimanAlbalkhi/research-engine) — LangGraph Agentic Research Agent
 Sourced research report with human query approval and scored self-correction.
