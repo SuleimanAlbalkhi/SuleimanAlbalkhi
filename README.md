@@ -14,8 +14,8 @@ Currently going deep on **agentic AI with LangGraph** and multi-step reasoning p
 
 ### [Hybrid AI Orchestrator](https://github.com/SuleimanAlbalkhi/langgraph-ticket-pipeline) — n8n + LangGraph + FastAPI
 **Production-grade backoffice automation combining Low-Code orchestration with Pro-Code agentic AI.**
-Real-world demo: Gmail → IMAP trigger → LangGraph pipeline (classify → extract → risk-evaluate) → Slack routing.
-`LangGraph` `FastAPI` `Ollama` `n8n` `Docker Compose` `Pydantic v2`
+Demo flow: n8n webhook → FastAPI → LangGraph pipeline (classify → extract → risk-evaluate) → n8n routing (escalation / normal).
+`LangGraph` `FastAPI` `Ollama` `n8n` `Docker Compose` `Pydantic`
 → Linear 3-node graph with deterministic grounding · 2-stage risk guard · measured on a held-out set
 → Two modes: **local** (no data leaves the host) · **Azure demo** (Container Apps, Managed Identity, deploy via GitHub Actions + OIDC)
 
@@ -27,7 +27,7 @@ Sourced research report with human query approval and scored self-correction.
 
 ### [On-Premise RAG Chatbot](https://github.com/SuleimanAlbalkhi/rag-chatbot) — Privacy-First
 Local LLM chatbot for SMEs — no API keys, no cloud, no data leaves the machine.
-`LangChain` `Ollama (Llama 3.2:3b)` `ChromaDB` `nomic-embed-text` `Streamlit`
+`LangChain` `Ollama (qwen2.5:3b)` `ChromaDB` `nomic-embed-text` `Streamlit`
 
 ### [explainable-pistol-detection](https://github.com/SuleimanAlbalkhi/explainable-pistol-detection) - Bachelor's Thesis: Explainable Computer Vision
 Comparison & validation of YOLOv12-nano vs. U-Net for weapon detection & segmentation.
