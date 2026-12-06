@@ -11,10 +11,12 @@ Currently going deep on **agentic AI with LangGraph** and multi-step reasoning p
 ## Featured Projects
 
 ### [Hybrid AI Orchestrator](https://github.com/SuleimanAlbalkhi/langgraph-ticket-pipeline) — n8n + LangGraph + FastAPI
-**Production-grade backoffice automation combining Low-Code orchestration with Pro-Code agentic AI.**
-Real-world demo: Gmail → IMAP trigger → LangGraph pipeline (classify → extract → risk-evaluate) → Slack routing.
-`LangGraph` `FastAPI` `Ollama` `n8n` `Docker Compose` `Pydantic v2`
-→ 3-node graph with self-correction loop · 2-stage risk guard · on-premise LLM · containerized end-to-end
+**Backoffice ticket automation: Low-Code orchestration (n8n) + Pro-Code agentic AI (LangGraph).**
+n8n webhook → FastAPI → LangGraph pipeline (classify → extract + grounding → 2-stage risk guard) → risk-based routing.
+Same code in two modes: **on-premise** (Ollama `qwen2.5:3b`, data never leaves the host) or **Azure** (`gpt-4.1-mini`, synthetic data only).
+`LangGraph` `FastAPI` `Pydantic v2` `Ollama` `Azure OpenAI` `Azure Container Apps` `n8n` `Docker Compose` `GitHub Actions` `Langfuse`
+→ Labeled dev + holdout sets, one change per eval run · holdout: risk recall 7/7, 0 invented names, cloud p95 2.9 s at ~$0.0008/ticket
+→ Deploy via OIDC + Managed Identity + Key Vault (no stored secrets) · masked Langfuse traces · alert on model failures
 
 ### [Research Engine](https://github.com/SuleimanAlbalkhi/research-engine) — LangGraph Agentic Research Agent
 Sourced research report with human query approval and scored self-correction.
@@ -41,6 +43,7 @@ Comparison & validation of YOLOv12-nano vs. U-Net for weapon detection & segment
 
 **Backend & Infrastructure**
 `Python` · `FastAPI` · `PostgreSQL` · `Docker` · `Docker Compose` · `REST APIs` · `JWT` · `n8n`
+`Azure (Container Apps · OpenAI · Key Vault)` · `GitHub Actions CI/CD` · `Langfuse`
 
 **Frontend & Tools**
 `Next.js 15` · `TypeScript` · `Streamlit` · `Git`
