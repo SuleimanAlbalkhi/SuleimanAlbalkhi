@@ -21,7 +21,8 @@ Demo flow: n8n webhook → FastAPI → LangGraph pipeline (classify → extract 
 
 ### [On-Premise RAG Chatbot](https://github.com/SuleimanAlbalkhi/rag-chatbot) — Privacy-First
 Local LLM chatbot for SMEs — no API keys, no cloud, no data leaves the machine.
-`LangChain` `Ollama (qwen2.5:3b)` `ChromaDB` `nomic-embed-text` `Streamlit`
+`LangChain` `Ollama (qwen2.5:3b)` `ChromaDB` `nomic-embed-text` `Streamlit` `Docker` `Langfuse`
+→ Evaluated on a held-out set: 6 / 7 unanswerable questions refused instead of answered with an invented fact · opt-in tracing with masked content
 
 ### [Research Engine](https://github.com/SuleimanAlbalkhi/research-engine) — LangGraph Agentic Research Agent
 Sourced research report with human query approval and scored self-correction.
@@ -39,7 +40,7 @@ Comparison & validation of YOLOv12-nano vs. U-Net for weapon detection & segment
 
 **AI & ML**
 `LangChain` · `LangGraph` · `RAG` · `Agentic AI` · `Ollama` · `ChromaDB` · `PyTorch`
-`YOLOv12` · `U-Net` · `Grad-CAM` · `Prompt Engineering` · `CNN`
+`YOLOv12` · `U-Net` · `Grad-CAM++` · `Prompt Engineering` · `CNN`
 
 **Backend & Infrastructure**
 `Python` · `FastAPI` · `PostgreSQL` · `Docker` · `Docker Compose` · `REST APIs` · `n8n` · `pytest`
@@ -50,7 +51,8 @@ Comparison & validation of YOLOv12-nano vs. U-Net for weapon detection & segment
 **Frontend & Tools**
 `Streamlit` · `Git` · `Claude Code`
 
-**Other languages:** Java · SQL
+**Other languages:** Java · SQL<br>
+**Languages:** German (C2) · English (B2) · Arabic (native)
 
 ---
 
