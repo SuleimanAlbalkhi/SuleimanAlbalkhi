@@ -60,4 +60,4 @@ Comparison & validation of YOLOv12-nano vs. U-Net for weapon detection & segment
 
 Open to **full-time roles** in AI Engineering or LLM Development — Germany, NRW region.
 
-[LinkedIn](https://linkedin.com/in/suleiman-albalkhi) · [Email](mailto:suleimanalbalkhi@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/suleiman-albalkhi-268b1a271) · [Email](mailto:suleimanalbalkhi@gmail.com)
