@@ -1,7 +1,7 @@
 ## Hi, I'm Suleiman
 
 **AI Engineering & Process Automation** · LLM applications and agentic workflows, measured on held-out data  
-B.Sc. Applied Computer Science, University of Duisburg-Essen (2026) · AI Software Development (part-time), SCALA stage systems
+B.Sc. Computer Science, University of Duisburg-Essen (2026) · AI Software Development (part-time), SCALA stage systems
 
 Focus: LLM Engineering · Agentic AI · Retrieval-Augmented Generation · Computer Vision
 
